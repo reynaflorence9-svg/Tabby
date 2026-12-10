@@ -1,0 +1,6 @@
+python-telegram-bot==21.0
+openai
+python-docx
+fpdf2
+arabic-reshaper
+python-bidi
